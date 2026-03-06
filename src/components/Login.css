@@ -1,0 +1,111 @@
+.login-page {
+    /* To push the footer down if the screen is large */
+    min-height: calc(100vh - 400px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-icon-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.user-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #3b5998;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.login-text {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.login-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form .form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    /* Keep it square as per screenshot */
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.login-form .form-group input:focus {
+    border-color: #3b5998;
+}
+
+.forgot-password {
+    text-align: right;
+    margin-top: -5px;
+}
+
+.forgot-password a {
+    color: #666;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+.btn-submit {
+    background-color: #3b5998;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    letter-spacing: 1px;
+    border-radius: 0;
+}
+
+.btn-submit:hover {
+    background-color: #2d4373;
+}
+
+.register-link-wrapper {
+    text-align: center;
+    margin-top: 5px;
+}
+
+.register-link {
+    color: #3b5998;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}

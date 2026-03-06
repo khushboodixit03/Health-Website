@@ -1,0 +1,294 @@
+/* ----- Health Dialogues Standalone Styles ----- */
+.hd-page-container {
+    background-color: var(--bg-white);
+    min-height: 100vh;
+    /* They use a distinct serif font for this particular site section layout */
+    font-family: 'Times New Roman', Times, serif;
+    color: #000;
+}
+
+/* Header */
+.hd-header {
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.hd-logo-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hd-logo-icon {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #3b608a;
+    border-radius: 50%;
+    position: relative;
+    margin-right: 15px;
+}
+
+.hd-logo-icon::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 15px;
+    height: 2px;
+    background-color: #3b608a;
+}
+
+.hd-logo-icon::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 2px;
+    height: 15px;
+    background-color: #3b608a;
+}
+
+.hd-logo-text-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.hd-logo-main {
+    font-size: 2.8rem;
+    letter-spacing: -1px;
+    line-height: 1;
+    font-family: 'Arial', sans-serif;
+    /* The logo specifically is sans-serif */
+    font-weight: 600;
+}
+
+.hd-green {
+    color: #1fb981;
+}
+
+.hd-blue {
+    color: #2c598d;
+}
+
+.hd-logo-sub {
+    align-self: flex-end;
+    font-size: 0.8rem;
+    font-family: Arial, sans-serif;
+    color: #777;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* Secondary Navigation Layout */
+.hd-nav {
+    /* Using borders instead of background colors */
+    border-top: 1px solid #ddd;
+    border-bottom: 3px solid #000;
+    margin-bottom: 30px;
+}
+
+.hd-nav-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.hd-nav-item {
+    flex: 1;
+    text-align: center;
+}
+
+.hd-nav-item a {
+    display: block;
+    padding: 15px 10px;
+    color: #000;
+    font-family: serif;
+    font-size: 1.05rem;
+    transition: color 0.2s;
+    text-decoration: none;
+}
+
+.hd-nav-item a:hover {
+    color: #2c598d;
+}
+
+/* Main Grid Layout */
+.hd-main-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 30px;
+    padding-bottom: 60px;
+}
+
+.hd-section-title {
+    font-size: 2rem;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+/* Left & Right Sidebars */
+.hd-article-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.hd-article-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.hd-article-item:last-child {
+    border-bottom: none;
+}
+
+.hd-article-title {
+    font-size: 1.15rem;
+    line-height: 1.4;
+    margin-bottom: 8px;
+    font-weight: normal;
+    color: #222;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.hd-article-title:hover {
+    color: #2c598d;
+    text-decoration: underline;
+}
+
+.hd-article-author {
+    font-family: 'Arial', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #333;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Center Carousel column */
+.hd-carousel-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.hd-slide-viewport {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    background-color: #000;
+}
+
+.hd-slide-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.hd-slide {
+    position: relative;
+    flex: 0 0 100%;
+    /* Ensure each slide takes exactly 100% of the viewport width */
+    height: 100%;
+}
+
+.hd-slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Cover ensures no bleeding, or use contain if keeping original aspect ratio is strict */
+    opacity: 0.9;
+}
+
+.hd-slide-counter {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: rgba(100, 80, 150, 0.8);
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.hd-carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s;
+    z-index: 10;
+}
+
+.hd-carousel-nav:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.hd-nav-prev {
+    left: 15px;
+}
+
+.hd-nav-next {
+    right: 15px;
+}
+
+.hd-carousel-caption {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-align: center;
+    color: #000;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .hd-main-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hd-sidebar-right {
+        display: none;
+        /* Hide 3rd column on medium screens for simplicity, or stack it */
+    }
+}
+
+@media (max-width: 900px) {
+    .hd-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hd-sidebar-right {
+        display: block;
+        /* Show if stacked */
+    }
+
+    .hd-nav-list {
+        flex-wrap: wrap;
+    }
+
+    .hd-nav-item {
+        flex-basis: 33.33%;
+    }
+}
